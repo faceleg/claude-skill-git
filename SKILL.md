@@ -8,7 +8,18 @@ description: >
 
 # Git Skill
 
-**Internal skill** — personal workflow conventions built up over time.
+**Created by faceleg / [pagesofinterest.net](https://pagesofinterest.net)**
+
+Git workflow skill for atomic commits, staging strategy, and commit message conventions — distilled from real-world practice.
+
+**Licence:** This skill is released under the
+[Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/)
+licence. You are free to share and adapt this skill for any purpose, provided
+you give appropriate credit to the original author.
+
+**Feedback & Support:** If you encounter questions about the methodology or
+have suggestions for improvement, open an issue on the skill's
+[GitHub repository](https://github.com/faceleg/claude-skill-git).
 
 ---
 
@@ -113,3 +124,17 @@ approval before running `git commit`. No exceptions.
 - Never skip hooks (`--no-verify`) without explicit user instruction
 - Never amend a published commit without explicit user instruction
 - Prefer creating a new commit over amending, unless the user explicitly asks
+
+---
+
+## Pre-Flight Check
+
+Before executing any git commit workflow, verify:
+
+1. Have staged files been shown to the user?
+2. Has the proposed commit message been shown?
+3. Has the user explicitly approved?
+4. Does the commit message follow the `type: description` convention?
+5. Are all staged files intentional (no auto-generated/asset catalog files added via glob)?
+
+If any check fails, pause and correct before proceeding.
